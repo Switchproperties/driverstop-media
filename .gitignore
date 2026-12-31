@@ -4,3 +4,4 @@ kit/check/
 kit/*.wav
 kit/*.log
 kit/node_modules/
+kit/__pycache__/

@@ -45,7 +45,6 @@ def build(e):
     return f"""<!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{html.escape(e['subject'])}</title></head>
 <body style="margin:0;padding:0;background-color:#EEF6FA;">
-<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;">{html.escape(e['preview'])}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EEF6FA;">
 <tr><td align="center" style="padding:24px 12px;">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background-color:#FFFFFF;border-radius:12px;">
@@ -55,7 +54,7 @@ def build(e):
 <tr><td style="padding:32px 32px 8px 32px;font-family:Arial,Helvetica,sans-serif;font-size:26px;line-height:32px;font-weight:bold;color:{NAVY};">{e['head']}</td></tr>
 <tr><td style="padding:8px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:26px;color:{INK};">
 <p style="margin:0 0 16px 0;">Hi there,</p>
-{body}{p(OFFER, f"font-weight:bold;color:{NAVY};")}{p(CTA, "margin-bottom:24px;")}
+{body}{p(OFFER, f"font-weight:bold;color:{NAVY};")}<p style="margin:0 0 24px 0;">{CTA}</p>
 </td></tr>
 <tr><td style="padding:0 32px 12px 32px;">
 <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>

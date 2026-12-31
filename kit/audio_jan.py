@@ -49,3 +49,18 @@ elif reel == 'tea':
     put('sfx', M0 + 2.58, bell(96, .8), .2); put('sfx', M0 + 2.6, bell(103, .6), .12)
     k.endcard(S['end'])
     k.finish('audio_tea.wav')
+elif reel == 'nye':
+    S = dict(text=0.0, street=3.6, job=6.6, drive=9.0, drop=10.8, reply=13.8, end=17.0); TOTAL = 20.8
+    k.start(TOTAL); k.groove(S['end'], full_from=3.4)
+    T0 = S['text']; put('sfx', T0, vib(.5), .22); put('sfx', T0 + .05, pop(520), .2)
+    for t in (.45, 1.2, 2.0): recv(T0 + t)
+    S0 = S['street']; put('sfx', S0, wind(3.0), .08); put('sfx', S0 + .15, pop(640), .18); put('sfx', S0 + 1.3, pop(820), .22)
+    put('sfx', S0 + 2.25, bell(96, .8), .18); put('sfx', S0 + 2.27, bell(103, .6), .1)
+    jobshot(S['job'], 1.3)
+    drive(S['drive'], 1.8)
+    doorstep(S['drop'], S['drop'] + 1.5)
+    for t in (.3, 1.1, 1.9, 2.6): put('sfx', S['drop'] + t, whoosh(.3, 2000, 8000), .05, .3); put('sfx', S['drop'] + t + .3, crunch(), .1, .3)
+    Y0 = S['reply']; send(Y0 + .15); recv(Y0 + 1.2); send(Y0 + 2.05)
+    k.endcard(S['end'])
+    for t in (.2, .9, 1.6, 2.4, 3.1): put('sfx', S['end'] + t, whoosh(.3, 2000, 8000), .05, -.3 + .15 * t); put('sfx', S['end'] + t + .32, crunch(), .1)
+    k.finish('audio_nye.wav')

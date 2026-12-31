@@ -115,7 +115,7 @@ function doorDrop(c, u, d, who, line, o = {}) {
   speechBubble(c, Math.min(780, cm.x - 30), cm.y - 170, line, back(prog(u, 1.5, 1.75)) * (1 - prog(u, 2.6, 2.75)), 60, { size: 62 });
   return { DA, CU };
 }
-function endDriver(c, u, line) {
+function endDriver(c, u, line, o = {}) {
   const lt = u, GR = 1062, Z = 1.15;
   coldSky(c, u, GR);
   const rk = eO(prog(lt, .05, .55));
@@ -134,6 +134,7 @@ function endDriver(c, u, line) {
   breath(c, DA._mouth.x, DA._mouth.y, u, 1.1, 1, .5);
   c.restore();
   c.fillStyle = lg(c, 0, 0, 0, 800, [0, "rgba(10,14,36,.92)"], [.7, "rgba(10,14,36,.7)"], [1, "rgba(10,14,36,0)"]); c.fillRect(0, 0, W, 800);
+  if (o.fx) o.fx(c, u);
   const L = IMG.logo, lw = 440, lh = lw * L.height / L.width, ly = 196;
   const kp = prog(lt, .05, .6), ky = (1 - elastic(kp)) * -700, kb = { y: 3 / 518, w: 289 / 1043, h: 289 / 518 };
   c.save(); c.translate(540, ly + lh * (kb.y + kb.h / 2) + ky); c.rotate((1 - eO(kp)) * -1.4); c.drawImage(IMG.key, -lw * kb.w / 2, -lh * kb.h / 2, lw * kb.w, lh * kb.h); c.restore();

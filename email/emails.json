@@ -1,0 +1,50 @@
+[
+ {
+  "key": "01",
+  "subject": "Short of a driver this January?",
+  "preview": "Post the job on DriverStop and nearby drivers get notified. 30 days free.",
+  "subject_len": 31,
+  "preview_len": 73,
+  "words": 83
+ },
+ {
+  "key": "02",
+  "subject": "Local drivers for Leeds businesses",
+  "preview": "DriverStop is relaunching in Leeds under new ownership. 30 days free.",
+  "subject_len": 34,
+  "preview_len": 69,
+  "words": 95
+ },
+ {
+  "key": "03",
+  "subject": "Quiet nights shouldn't cost you a driver",
+  "preview": "Post a job only when orders pick up. 30 days free, then \u00a310.99 a month.",
+  "subject_len": 40,
+  "preview_len": 71,
+  "words": 75
+ },
+ {
+  "key": "04",
+  "subject": "How DriverStop works, in three steps",
+  "preview": "Post the job, nearby drivers get notified, a driver who wants it takes it.",
+  "subject_len": 36,
+  "preview_len": 74,
+  "words": 79
+ },
+ {
+  "key": "05",
+  "subject": "Ready for the weekend rush?",
+  "preview": "If a driver lets you down, post the job and nearby drivers get notified.",
+  "subject_len": 27,
+  "preview_len": 72,
+  "words": 82
+ },
+ {
+  "key": "06",
+  "subject": "Any questions about DriverStop?",
+  "preview": "Reply to this email and someone from our team will help you get set up.",
+  "subject_len": 31,
+  "preview_len": 71,
+  "words": 90
+ }
+]

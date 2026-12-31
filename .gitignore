@@ -1,0 +1,6 @@
+kit/frames/
+kit/scenes/
+kit/check/
+kit/*.wav
+kit/*.log
+kit/node_modules/
